@@ -120,9 +120,9 @@ status: open to opportunities 🚀
 <td colspan="2">
 
 #### 🏥 MediQueue — Multi-Tenant Clinic Management SaaS
-**.NET 9 (Clean Architecture, CQRS + MediatR) · Angular 18 (Standalone/Signals) · Redis · Hangfire · Twilio WhatsApp · Groq AI**
+**.NET 9 (Clean Architecture, CQRS + MediatR) · Angular 18 · EF Core (PostgreSQL / SQL Server) · SignalR · Redis · Hangfire · OpenAI drug-interaction check**
 
-A production-grade EMR platform built to take a single clinic pilot to a true multi-tenant SaaS: role-based access, background job processing, WhatsApp-based patient notifications with AI-generated messages, and a security-first backend audited end-to-end.
+A multi-tenant clinic management and EMR platform: appointments, clinical visits, invoicing, real-time updates over SignalR, background jobs for missed appointments and overdue invoices, JWT authentication with rate limiting, and an AI-assisted drug-interaction check.
 
 <a href="https://github.com/jodx19/MediQueue-Server"><img src="https://img.shields.io/badge/Server_Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://github.com/jodx19/MediQueue-Client"><img src="https://img.shields.io/badge/Client_Repo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -157,9 +157,9 @@ Freelance client project — an e-commerce storefront for a dental supply busine
 <td width="50%">
 
 #### 🛒 SafiStore
-**Angular 17+ · .NET · Glassmorphism UI**
+**Angular 20 · ASP.NET Core 8 · Tailwind CSS**
 
-Full e-commerce application with an interconnected storefront, admin dashboard, and a custom dark/purple design system — frontend and backend built as separate, independently deployable projects.
+Full e-commerce application with a storefront, cart and checkout flow, and an admin dashboard — frontend and backend built as separate, independently deployable projects.
 
 <a href="https://safistore.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://github.com/jodx19/safistore-front-end-angular-"><img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
