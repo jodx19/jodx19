@@ -1,171 +1,84 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Mahmoud%20Mostafa%20(Safi)&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20.NET%20%2B%20Angular%20Developer&descSize=22&descAlignY=58" width="100%" alt="Banner" />
-
-<a href="https://github.com/jodx19">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=700&lines=From+dentistry+to+software+engineering;Multi-tenant+SaaS+%26+Clean+Architecture;Healthtech+systems+built+with+.NET+and+Angular;Open+to+remote+junior+.NET+%2F+full-stack+roles" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-mostafa-824169244)
-[![Email](https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:elsafi19_dx72@yahoo.com)
-![Open to work](https://img.shields.io/badge/Open_to_work-0891B2?style=for-the-badge&logo=rocket&logoColor=white)
-![Location](https://img.shields.io/badge/Minya,_Egypt-EF4444?style=for-the-badge&logo=googlemaps&logoColor=white)
-
-</div>
-
----
-
-## 🦷➡️💻 About me
-
-> I started in a dental clinic: a degree in **Oral and Dental Medicine** from Minia University, then a career change through the **ITI Full Stack .NET program**. The habits that carried over are the ones that matter in code too: plan before you cut, verify before you close.
-
-I build backends with **.NET 8/9 and Clean Architecture** and frontends with **Angular**. Because I have sat on the clinic side of the desk, my healthtech projects start from real clinical workflows.
+<img src="assets/banner.svg" alt="Mahmoud Mostafa (Safi): Full Stack .NET + Angular developer, open to remote junior roles" width="100%" />
 
 <div align="center">
 
-| 🎓 Education | 💼 Currently | 🎯 Focus |
-|:---:|:---:|:---:|
-| Oral & Dental Medicine, Minia University<br/>Full Stack .NET, ITI | Backend / AI engineering intern at FlyRank<br/>(LLM APIs, vector search) | Multi-tenant SaaS<br/>Clean Architecture<br/>Healthtech |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-mostafa-824169244)
+[![Email](https://img.shields.io/badge/Email-FB7185?style=flat-square&logo=maildotru&logoColor=white)](mailto:elsafi19_dx72@yahoo.com)
+[![Projects](https://img.shields.io/badge/Projects-2DD4BF?style=flat-square&logo=github&logoColor=0B1220)](#selected-work)
+![Minya, Egypt](https://img.shields.io/badge/Minya,_Egypt-FBBF24?style=flat-square&logo=googlemaps&logoColor=0B1220)
 
 </div>
 
----
+## Hello 👋
 
-## 🛠️ Tech stack
+I started in a dental clinic, studied **Oral and Dental Medicine** at Minia University, then switched careers through the **ITI Full Stack .NET program**. What came with me: plan before you cut, verify before you close.
 
-<div align="center">
+I build backends with **.NET 8/9 and Clean Architecture** and frontends with **Angular**. Having sat on the clinic side of the desk, I start healthtech projects from real clinical workflows. Right now I am a backend / AI engineering intern at FlyRank (LLM APIs, vector search) and looking for a **remote junior .NET or full-stack role**.
 
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,docker&theme=dark" alt="Backend icons" /><br/><br/>
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=angular,ts,js,react,tailwind,html,css&theme=dark" alt="Frontend icons" /><br/><br/>
-**Data, testing and tools**<br/>
-<img src="https://skillicons.dev/icons?i=neo4j,githubactions,vercel,git,github,vscode,visualstudio&theme=dark" alt="Tools icons" />
+## Stack
 
-<br/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,ts,js,react,tailwind,postgres,redis,docker,githubactions,git&theme=dark&perline=12" alt="C#, .NET, Angular, TypeScript, JavaScript, React, Tailwind, PostgreSQL, Redis, Docker, GitHub Actions, Git" />
+</p>
 
-`MediatR (CQRS)` · `EF Core` · `FluentValidation` · `SignalR` · `Hangfire` · `JWT` · `SQL Server` · `xUnit` · `Jest` · `Playwright` · `Serilog`
+<p align="center">
+  <sub>MediatR (CQRS) · EF Core · FluentValidation · SignalR · Hangfire · JWT · SQL Server · Neo4j · xUnit · Jest · Playwright · Serilog</sub>
+</p>
 
-</div>
-
----
-
-## 🚀 Featured projects
+## Selected work
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
-### 🏥 MediQueue
-**Multi-tenant clinic management and EMR**
-
-Appointments, clinical visits, invoicing, reports and audit logs, with real-time updates and background jobs.
-
-- .NET 9, Clean Architecture, CQRS (MediatR)
-- EF Core (PostgreSQL / SQL Server), Redis, Hangfire, SignalR
-- JWT + Identity, rate limiting, xUnit, CI
-- Angular 18, Tailwind, Jest and Playwright
-- AI-assisted drug-interaction check (OpenAI API)
-
-[![Server](https://img.shields.io/badge/Server-181717?style=flat-square&logo=github)](https://github.com/jodx19/MediQueue-Server)
-[![Client](https://img.shields.io/badge/Client-181717?style=flat-square&logo=github)](https://github.com/jodx19/MediQueue-Client)
-
+<a href="https://github.com/jodx19/MediQueue-Server"><img src="assets/card-mediqueue.svg" alt="MediQueue" width="100%" /></a>
+<br/>
+<b>MediQueue</b> · multi-tenant clinic management and EMR. Clean Architecture, CQRS, EF Core, Redis, Hangfire, SignalR, JWT, CI. AI-assisted drug-interaction check.
+<br/>
+<a href="https://github.com/jodx19/MediQueue-Server">Server</a> · <a href="https://github.com/jodx19/MediQueue-Client">Client</a>
 </td>
 <td width="50%" valign="top">
-
-### 🛍️ SafiStore
-**E-commerce storefront, admin panel and API**
-
-Catalog, cart, checkout and order history, plus an admin panel for products, orders and customers.
-
-- ASP.NET Core 8 REST API, JWT, rate limiting, Swagger, CI
-- Angular 20 standalone components, Tailwind
-- NSwag-generated API client, deployed on Vercel
-
-[![Live demo](https://img.shields.io/badge/Live_demo-8B5CF6?style=flat-square&logo=vercel&logoColor=white)](https://safistore.vercel.app)
-[![Frontend](https://img.shields.io/badge/Frontend-181717?style=flat-square&logo=github)](https://github.com/jodx19/safistore-front-end-angular-)
-[![API](https://img.shields.io/badge/API-181717?style=flat-square&logo=github)](https://github.com/jodx19/SafiStore-Backend-API)
-
+<a href="https://github.com/jodx19/SafiStore-Backend-API"><img src="assets/card-safistore.svg" alt="SafiStore" width="100%" /></a>
+<br/>
+<b>SafiStore</b> · e-commerce storefront with cart, checkout and admin panel. ASP.NET Core 8 API with JWT and rate limiting, Angular 20 frontend.
+<br/>
+<a href="https://safistore.vercel.app">Live demo</a> · <a href="https://github.com/jodx19/safistore-front-end-angular-">Frontend</a> · <a href="https://github.com/jodx19/SafiStore-Backend-API">API</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🏭 Simple ERP System
-**Orders, POS, inventory and users**
-
-Customers, suppliers, point of sale, reports and role-based access (Admin, Manager, Employee).
-
-- ASP.NET Core 9, SQL Server, Identity + JWT
-- SignalR live order updates
-- Angular 17 dashboard with charts
-
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/jodx19/Simple-Erp-System)
-
+<a href="https://github.com/jodx19/Simple-Erp-System"><img src="assets/card-erp.svg" alt="Simple ERP" width="100%" /></a>
+<br/>
+<b>Simple ERP</b> · orders, POS, inventory, reports and role-based access. ASP.NET Core 9, SQL Server, SignalR, Angular 17.
+<br/>
+<a href="https://github.com/jodx19/Simple-Erp-System">Repository</a>
 </td>
 <td width="50%" valign="top">
-
-### 🛡️ ErrorMonitor
-**Centralized error handling and logging**
-
-A global exception handler returns standard `ProblemDetails` and logs every failure to Seq with the user id.
-
-- ASP.NET Core, Serilog, Seq, JWT, health checks
-- Angular client with an HTTP interceptor
-
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/jodx19/ErrorMonitor)
-
+<a href="https://github.com/jodx19/ErrorMonitor"><img src="assets/card-errormonitor.svg" alt="ErrorMonitor" width="100%" /></a>
+<br/>
+<b>ErrorMonitor</b> · one global exception handler, standard ProblemDetails responses, Serilog logs in Seq with the user id, Angular client.
+<br/>
+<a href="https://github.com/jodx19/ErrorMonitor">Repository</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-
-### 🕸️ Dental Referral Network
-**Graph database explorer**
-
-Multi-hop referral queries in Cypher on CognoDB, shown as a network graph in the browser.
-
-- .NET 8 API, Neo4j driver, Angular 17, vis-network
-
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/jodx19/Wexa-AI-Assessment)
-
+<a href="https://github.com/jodx19/Art4Print"><img src="assets/card-art4print.svg" alt="Art4Print" width="100%" /></a>
+<br/>
+<b>Art4Print</b> · bilingual storefront and admin dashboard for a print shop. Node.js, Express, PostgreSQL.
+<br/>
+<a href="https://github.com/jodx19/Art4Print">Repository</a>
 </td>
 <td width="50%" valign="top">
-
-### 🔒 JWT header disclosure
-**Security write-up**
-
-Reproduction of an ASP.NET Core `WWW-Authenticate` header issue where token values are echoed back in the response.
-
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github)](https://github.com/jodx19/jwt-security-header-leak)
-
+<a href="https://github.com/jodx19/DigitalNotesManager"><img src="assets/card-notes.svg" alt="Digital Notes Manager" width="100%" /></a>
+<br/>
+<b>Digital Notes Manager</b> · Windows Forms notes app with categories and reminders. C#, EF Core, SQL Server.
+<br/>
+<a href="https://github.com/jodx19/DigitalNotesManager">Repository</a>
 </td>
 </tr>
 </table>
 
-<details>
-<summary><b>🧰 More projects</b></summary>
-<br/>
-
-| Project | What it is |
-|---|---|
-| [Art4Print](https://github.com/jodx19/Art4Print) | Storefront and admin dashboard for a print shop (Node.js, Express, PostgreSQL) |
-| [DigitalNotesManager](https://github.com/jodx19/DigitalNotesManager) | Windows Forms notes app with EF Core and SQL Server |
-| [SQL-ExaminationSystemDB](https://github.com/jodx19/SQL-ExaminationSystemDB) | SQL Server database design for an online exam system |
-| [Landing pages](https://github.com/jodx19?tab=repositories) | Freelance landing pages: El-Wad Premium, Royal Stay Hotel, Dental Landing Page, El-mo3rad |
-
-</details>
-
----
-
-<div align="center">
-
-### 🤝 Let's build something
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mahmoud_Mostafa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-mostafa-824169244)
-[![Email](https://img.shields.io/badge/Email-Send_a_message-8B5CF6?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:elsafi19_dx72@yahoo.com)
+**Also:** [Dental Referral Network](https://github.com/jodx19/Wexa-AI-Assessment) (graph database take-home: Cypher, .NET 8, Angular) · [JWT header disclosure](https://github.com/jodx19/jwt-security-header-leak) (security write-up) · [SQL Examination System DB](https://github.com/jodx19/SQL-ExaminationSystemDB) (T-SQL design)
 
 <details>
 <summary><b>نبذة بالعربي</b></summary>
@@ -173,6 +86,6 @@ Reproduction of an ASP.NET Core `WWW-Authenticate` header issue where token valu
 مطور Full Stack .NET من مصر، جاي من خلفية طب الأسنان. الدقة والانضباط اللي اتعلمتهم في العيادة بقيوا أساس طريقتي في بناء الأنظمة: Clean Architecture، تخطيط قبل التنفيذ، ومراجعة فعلية قبل ما أقول إن أي حاجة "خلصت".
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer" />
+<br/>
 
-</div>
+<a href="https://www.linkedin.com/in/mahmoud-mostafa-824169244"><img src="assets/footer.svg" alt="Let's build something good together" width="100%" /></a>
