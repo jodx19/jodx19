@@ -160,15 +160,6 @@ Reproduction of an ASP.NET Core `WWW-Authenticate` header issue where token valu
 
 ---
 
-## 📊 GitHub stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=jodx19&show_icons=true&theme=radical&hide_border=true&border_radius=12" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=jodx19&layout=compact&langs_count=8&theme=radical&hide_border=true&border_radius=12" alt="Top languages" />
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Let's build something
